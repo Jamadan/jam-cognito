@@ -7,9 +7,7 @@
     "build": "webpack --config webpack.config.js",
     "watch": "webpack --watch --config webpack.config.js",
     "lint": "eslint src/**/*.{ts,tsx}",
-    "generate-icons": "node scripts/generate-icons.js",
-    "placeholder-icons": "node scripts/create-placeholder-icons.js",
-    "prebuild": "npm run placeholder-icons"
+    "package": "npm run build && cd dist && zip -r ../jam-cognito.zip . && cd .. && echo 'Package created: jam-cognito.zip'"
   },
   "dependencies": {
     "@emotion/react": "^11.10.6",

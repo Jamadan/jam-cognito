@@ -1,6 +1,7 @@
 // Type definitions for Chrome extension API
 // This is a simplified version to address linter errors
 
+/* eslint-disable @typescript-eslint/no-explicit-any */
 interface Chrome {
   storage: {
     sync: {
