@@ -3,3 +3,9 @@ dist/
 .DS_Store
 *.log 
 jam-cognito.zip
+
+# Local environment files: never commit them. Commit examples as .env.example or .env.<name>.example
+.env
+.env.*
+!.env.example
+!.env.*.example
